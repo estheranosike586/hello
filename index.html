@@ -1,48 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width">
-        <title>Navbar</title>
-        <link rel="stylesheet" href="style.css">
-        </head>
-        <body>
-            <header class="navbar">
-             <div class="logo">
-                 <img src="football.png" alt="Logo" width="60" height=":60">
-             </div>
-                <button class="menu-top" id="menu-top">&#9776;</button>
-                <!-- creating the navigation links-->
-                 <nav class="nav-links">
-                    <a href="#">Home</a>
-                    <a href="#">About</a>
-                    <a href="#">Services</a>
-                    <a href="#">Contact</a>
-                    <a href="#">Product</a>
-                 </nav>
-            </header>
-            <section class="simple-section">
-                <div class="container">
-                    <h2>This is my first website</h2>
-                    <p>My first website is a simple HTML page
-                        XYZ
-                    </p>
-                    <a href="#" class="btn"> Contact me</a>
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <title>Eclat fragrances|Luxury Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="navbar">
+         <div class="Eclat"> <a href="index.html"></a>
+             <img src="download (6).jpg" alt="Logo" width="60" height=":60">
+         </div>
+        <button class="menu-top" id="menu-top">&#9776;</button>
+        <!-- creating the navigation links-->
+           <nav class="nav-links">
+               <a href="#simple-section">Home</a>
+               <a href="About.html">About</a>
+               <a href="collection.html">collection</a>
+               <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <!-- Hero section-->
+         <section class="hero"> 
+            <img src="bell.jpg" alt="Luxury perfume">
+            <div class="hero-content">
+                 <p>THE ART OF FINE FRAGRANCE.</p>
+                 <h1>Discover your Signature Scent.</h1>
+                 <p> Elegant fragrances crafted to leave a lasting impression. Find a scent that tells your story.</p>
+                 <button>Explore collections</button>
+            </div>
+         </section>
+
+
+       </section>
+       <!-- About section-->
+            <section class="About">
+                <div class="About-content">
+                    <h2>Beauty in every world.</h2>
+                    <p>At Eclat Fragrances, we believe that a fragrance is more than just a scent.<br>It is an expression of personality, elegance and individuality.</p>
+                    <p> Our collection is carefully selected to help you express yourself with confidence and sophistication.</p>
+                    <button>Explore our world</button>
                 </div>
-                 </section>
-            <section class="simple-section1">
-                <div class="container1">
-                    <h2>My first design</h2>
-                    <p>My first website is a simple HTML page
-                        XYZ
-                    </p>
-                    <a href="#" class="btn"> Contact me</a>
+            </section>       
+        
+
+           <!-- Collection section-->
+            <section class="collection">
+              <h2>Our collection.</h2>
+              <p>Find the fragrance that matches your style.</p>
+                <div class="collection-card" style="display: flex;">
+                    
+                <div class="card">
+                    <img src="luxury.jpg" alt="luxury.jpg" width="200" height="200">
+                    <h3>Luxury scents.</h3>
+                    <p>Feels good.</p>
                 </div>
-                
-                <div class="img-section">
-                    <img src="football.png" alt="logo" width="200" height="200">
+                <div class="card">
+                    <img src="perfume.jpg" alt="perfume.jpg" width="200" height="200">
+                    <h3>Woody scents.</h3>
+                    <p>Step into any occasion with style.</p>
                 </div>
+                <div class="card">
+                    <img src="oriental.jpg" alt="oriental.jpg" width="200" height="200">
+                    <h3>Oriental scents.</h3>
+                    <p>Slay effortlessly</p>
+                </div>
+                <div class="card">
+                    <img src="fresh.jpg" alt="fresh.jpg" width="200" height="200">
+                    <h3>Fresh scents</h3> 
+                    <p> Clean, light and refreshing.</p>
+                </div>
+                </div>  
             </section>
+
+            <!-- Form-->
+                <section class="form-section">
+                    <form action="https://api.web3forms.com/submit" method="POST">
+               <input type="hidden" name="access_key" value="43f857a3-3eba-4952-b2d8-318fb4c147fd">
+                <input type="text" placeholder="Name" name="name" required>
+                <input type="email" placeholder="Email" name="email" required>
+                <textarea placeholder="message" id=""></textarea>
+                <button type="submit">Enter</button>
+          </form>
+       
+
+             <div class="img-form">
+                <img src="bell2.jpg" alt="Harvard 1">
+
+             </div>
+                </section>
+             <footer>
+                <span>&copy; 2024 My website, All rights reserved.</span>
+                <span>facebook</span>
+                <span>twitter</span>
+                <span>instagram</span>
+             </footer>
+                </section>
             <script src="index.js"></script>
             </body>
          </html>
