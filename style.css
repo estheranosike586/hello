@@ -8,7 +8,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: blue;
+    background-color: yellowgreen;
     padding: 1rem 2rem;
     box-shadow: 0.2px 4px rgba(0, 0, 0, 0.5);
     position: relative;
@@ -18,7 +18,7 @@
 .logo{
     font-weight: bold;
     font-size: 1.5rem;
-    color: blueviolet;
+    color: lightgreen;
 
 
 }
@@ -31,13 +31,13 @@
 
 .nav-links a{
     text-decoration: none;
-    color: aqua;
+    color: black;
     font-size: 0.95;
 
 }
 
 .nav-links a:hover{
-    color: brown;
+    color: yellow;
 }
 
 /* hover button */
@@ -61,7 +61,7 @@
         top: 100%;
         left: 0;
         width: 100%;
-        background-color: blueviolet;
+        background-color: yellowgreen;
         flex-direction: column;
         padding: 1rem 2rem;
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
@@ -72,4 +72,57 @@
     .nav-links.active{
         display: flex;
     }
+}
+
+body{
+    color: midnightblue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    line-height: 1.6;    
+}
+
+.simple-section {
+    background-color: yellow;
+    text-align: center;
+    padding: 50px 20px;
+}
+.container {
+    max-width: 2000px;
+    margin: 0 auto;
+
+}
+
+.simple-section h2{
+    color: black;
+    font-size: 2.5rem;
+}
+
+.simple-section p{
+    color: black;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block; 
+    background-color: yellowgreen;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: yellowgreen
+}
+.simple-section1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ccc;
+    margin: 20px;
+}
+.simple-section1 {
+    display: flex;
+    text-align: center;
+    margin: 20px;
+    padding: 40px 20px;
 }
